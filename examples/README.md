@@ -1,0 +1,2 @@
+# Fixtures
+These intentionally faulty source snippets are not production code. Do not import into a live Unity project or execute automatically. Expected results are targets for future verifier, not observed results. Each bad method has a safe counterpart; Unity cases require a separate Unity harness. Test manifest and automated runner are future work.
