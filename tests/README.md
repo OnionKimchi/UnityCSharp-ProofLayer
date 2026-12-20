@@ -1,0 +1,2 @@
+# Test plan
+Unit: parser, semantic lowering, obligation generation. Integration: multi-file caller contracts, checked/unchecked arithmetic, Unity project loading. Regression: fixture pairs, vacuous proofs, unknown/unsupported cases, annotation-only preservation. Future runner must compare expected diagnostic IDs and statuses, not merely exit codes. No tests executed yet.
